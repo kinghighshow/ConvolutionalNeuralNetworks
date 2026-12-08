@@ -1,0 +1,18 @@
+{
+  "model": "VGG16 frozen conv base + Dense(256, ReLU) + Dropout(0.5) + Dense(1, sigmoid), data augmentation",
+  "epochs_run": 10,
+  "best_epoch_by_val_loss": 8,
+  "train_accuracy_best_epoch": 0.967,
+  "val_accuracy_best_epoch": 0.979,
+  "train_accuracy_last_epoch": 0.9785,
+  "val_accuracy_last_epoch": 0.968,
+  "best_model_val_loss": 0.1517,
+  "best_model_val_accuracy": 0.979,
+  "best_model_test_loss": 0.1991,
+  "best_model_test_accuracy": 0.979,
+  "trainable_parameters": 3277313,
+  "frozen_parameters": 14714688,
+  "training_minutes": 64.8,
+  "tensorflow": "2.16.2",
+  "keras": "3.15.1"
+}
