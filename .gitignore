@@ -1,0 +1,5 @@
+# Local datasets and generated artifacts
+data/
+models/eche/
+.ipynb_checkpoints/
+__pycache__/
