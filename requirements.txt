@@ -1,9 +1,14 @@
-# Versions used for the completed notebook (Python 3.12).
+# Python 3.12 — exact versions used to execute every 05D notebook (Eche, Antonio, John, Sultan).
+# Full transitive lock: requirements-lock.txt
 tensorflow==2.16.2
 keras==3.15.1
 numpy==1.26.4
+pandas==3.0.6
+scikit-learn==1.9.1
 pillow==13.0.0
 matplotlib==3.11.2
+plotly==7.2.0
+kaleido==1.5.2
 nbformat==5.11.1
 nbconvert==7.17.2
 ipykernel==7.4.0
