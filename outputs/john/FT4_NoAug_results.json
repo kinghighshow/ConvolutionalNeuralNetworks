@@ -1,0 +1,39 @@
+{
+  "experiment": "FT4_NoAug",
+  "unfrozen_layers": 4,
+  "unfrozen_layer_names": [
+    "block5_conv1",
+    "block5_conv2",
+    "block5_conv3",
+    "block5_pool"
+  ],
+  "augmentation": false,
+  "optimizer": "RMSprop",
+  "learning_rate": 1e-05,
+  "batch_size": 32,
+  "image_size": [
+    180,
+    180
+  ],
+  "seed": 42,
+  "epochs_run": 10,
+  "best_epoch_by_val_loss": 4,
+  "train_accuracy_best_epoch": 0.9984999895095825,
+  "val_accuracy_best_epoch": 0.9800000190734863,
+  "train_accuracy_last_epoch": 0.9980000257492065,
+  "val_accuracy_last_epoch": 0.9800000190734863,
+  "best_model_val_accuracy": 0.9800000190734863,
+  "best_model_val_loss": 0.12832528352737427,
+  "accuracy_gap_best_epoch": 0.01849997043609619,
+  "trainable_parameters": 10356737,
+  "frozen_parameters": 7635264,
+  "training_minutes": 31.195653538333136,
+  "tensorflow": "2.16.2",
+  "keras": "3.15.1",
+  "baseline_sha256": "44076c644fd3b0da888a05a76827adb24a2e5566a8b678604bf217c6635e4593",
+  "training_validation_sha256": "0bec3b34b26df53a32ce7ca1708dec8aafbe2db8f389a0543f4dd4e4b735c509",
+  "model_path": "models/john/FT4_NoAug.keras",
+  "history_path": "models/john/FT4_NoAug_history.csv",
+  "model_sha256": "dd518495452ec74624155bbaa9fc7a3d4d16b20ad31479e163b810af026c8262",
+  "history_sha256": "4c6126c47082b3a363673d0733ed85973a76c25503e70b6f9793e88b71ae8381"
+}

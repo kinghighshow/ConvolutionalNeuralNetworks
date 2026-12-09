@@ -1,0 +1,6 @@
+{
+  "training_minutes": 29.26960303999998,
+  "best_epoch": 4,
+  "baseline_sha256": "44076c644fd3b0da888a05a76827adb24a2e5566a8b678604bf217c6635e4593",
+  "training_validation_sha256": "0bec3b34b26df53a32ce7ca1708dec8aafbe2db8f389a0543f4dd4e4b735c509"
+}

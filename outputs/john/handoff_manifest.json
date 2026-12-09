@@ -1,0 +1,59 @@
+{
+  "required_ft4_complete": true,
+  "bonus_experiments_complete": true,
+  "baseline_comparison_ready": true,
+  "test_set_reserved_for_sultan": true,
+  "experiments": {
+    "FT4": {
+      "status": "verified",
+      "files": [
+        {
+          "path": "models/john/FT4.keras",
+          "size_mib": 68.732
+        },
+        {
+          "path": "models/john/FT4_history.csv",
+          "size_mib": 0.001
+        },
+        {
+          "path": "outputs/john/FT4_results.json",
+          "size_mib": 0.001
+        }
+      ]
+    },
+    "FT8": {
+      "status": "verified",
+      "files": [
+        {
+          "path": "models/john/FT8.keras",
+          "size_mib": 68.732
+        },
+        {
+          "path": "models/john/FT8_history.csv",
+          "size_mib": 0.001
+        },
+        {
+          "path": "outputs/john/FT8_results.json",
+          "size_mib": 0.001
+        }
+      ]
+    },
+    "FT4_NoAug": {
+      "status": "verified",
+      "files": [
+        {
+          "path": "models/john/FT4_NoAug.keras",
+          "size_mib": 68.722
+        },
+        {
+          "path": "models/john/FT4_NoAug_history.csv",
+          "size_mib": 0.001
+        },
+        {
+          "path": "outputs/john/FT4_NoAug_results.json",
+          "size_mib": 0.001
+        }
+      ]
+    }
+  }
+}
