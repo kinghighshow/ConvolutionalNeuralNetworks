@@ -1,9 +1,9 @@
 # Fine-Tuning VGG16 for Better Performance
 
-**Workshop:** Fine Tuning ANN Workshop: the challenge at the bottom of `CourseNotebooks/05D_fine_tuning_vgg16.ipynb`, completed in that notebook under **✅ Challenge Solutions**
+**Workshop:** Fine Tuning ANN Workshop (the challenge at the bottom of `CourseNotebooks/05D_fine_tuning_vgg16.ipynb`)
 **Course:** CSCN8010, Conestoga College (Applied AI and Machine Learning)
 
-| Student | ID | Part |
+| Student | ID | Contribution |
 |---|---|---|
 | Sultan Akinola Atanda | 9114837 | Task 3: test-set comparison, overfitting analysis, reflection, merge and submission |
 | Echezona Oji | 9078881 | Dataset split (05A), "To the Student" answers, fast feature extraction |
@@ -33,33 +33,27 @@ All runs used 10 epochs, batch 32 and seed 42, and kept the checkpoint with the 
 - **28 test images are misclassified by all four models.** They have unusual poses, people in the frame, small or hidden animals, and one non-photo placeholder.
 - **Bonus, backbone:** with the same pooled head, frozen **ResNet50** beats frozen VGG16 on test (97.90% vs 97.60% accuracy, 0.063 vs 0.100 log loss). That makes fine-tuning ResNet50 the most promising next step.
 
-All solutions are in `CourseNotebooks/05D_fine_tuning_vgg16.ipynb`, directly under the challenge cell. Part 4 has the full comparison, the charts and the reflection answers.
+All the solutions are in `CourseNotebooks/05D_fine_tuning_vgg16.ipynb`, directly under the challenge cell.
 
 ## Repository layout
 
 ```
-CourseNotebooks/
-  05D_fine_tuning_vgg16.ipynb        course notebook; challenge solutions (Parts 1–4, executed outputs) at the bottom
-  05D_eche.ipynb                     standalone Part 1: dataset split, To the Student answers, feature extraction
-  05D_antonio.ipynb                  standalone Part 2: Task 1 baseline
-  05D_john.ipynb                     standalone Part 3: Task 2 fine-tuning experiments
-  05D_sultan.ipynb                   standalone Part 4: Task 3 comparison, overfitting, bonus, reflection
-src/
-  model_evaluation.py                TrainingRecord, TestSetEvaluator, BackboneComparison
-  results_visuals.py                 ResultsVisualizer (Plotly charts)
-models/antonio/, models/john/        trained checkpoints (.keras) and training histories
-outputs/antonio/, outputs/john/, outputs/sultan/   results JSON/CSV and figures
-requirements.txt                     pinned direct dependencies
-requirements-lock.txt                full pinned environment (pip freeze)
+CourseNotebooks/05D_fine_tuning_vgg16.ipynb   lesson + the completed challenge (under "Challenge Solutions")
+src/model_evaluation.py                       TrainingRecord, TestSetEvaluator, BackboneComparison
+src/results_visuals.py                        ResultsVisualizer (Plotly charts)
+models/antonio/, models/john/                 trained checkpoints (.keras) and training histories
+outputs/antonio/, outputs/john/, outputs/sultan/   results (JSON/CSV) and figures
+requirements.txt                              pinned direct dependencies
+requirements-lock.txt                         full pinned environment
 ```
 
 ## Reproduce
 
-1. Use **Python 3.12** and install the pinned versions: `pip install -r requirements.txt` (or `requirements-lock.txt` for the exact environment).
-2. Put the Kaggle Dogs vs Cats `train.zip` somewhere local, set `DOGS_CATS_ZIP=/path/to/train.zip`, and run `05D_eche.ipynb`. It builds `data/kaggle_dogs_vs_cats_small/` (git-ignored).
-3. Run the notebooks in order: `05D_antonio.ipynb` → `05D_john.ipynb` (set `RUN_TRAINING = True`) → `05D_sultan.ipynb`. Each one reads the previous part's artifacts from `models/` and `outputs/`. On CPU, the baseline takes about 65 min and the three fine-tuning runs about 105 min. Task 3 takes about 20 min, because it only runs inference plus the bonus feature extraction.
+1. Use Python 3.12 and run `pip install -r requirements.txt` (or use `requirements-lock.txt` for the exact environment).
+2. Download the Kaggle Dogs vs Cats `train.zip` and set `DOGS_CATS_ZIP=/path/to/train.zip`. The first solution section builds `data/kaggle_dogs_vs_cats_small/` from it (the folder is git-ignored).
+3. Run the solution sections in order: dataset split, Task 1, Task 2 (set `RUN_TRAINING = True`), then Task 3. Each section saves its models and results to `models/` and `outputs/`, and the next section loads them. On a CPU, Task 1 takes about 65 minutes, the three Task 2 runs about 105 minutes in total, and Task 3 about 20 minutes.
 
-Every notebook was executed top to bottom with TensorFlow 2.16.2 / Keras 3.15.1 / NumPy 1.26.4. `05D_sultan.ipynb` checks SHA-256 hashes to confirm that John's three models were trained from Antonio's exact baseline checkpoint.
+Everything was run with TensorFlow 2.16.2, Keras 3.15.1 and NumPy 1.26.4. Task 3 checks SHA-256 hashes to confirm that the fine-tuned models were trained from the saved baseline.
 
 ---
 
